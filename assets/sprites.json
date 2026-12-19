@@ -1,0 +1,97 @@
+{
+  "lulu": {
+    "classic": {
+      "label": "小鸡毛",
+      "reactionClips": true,
+      "idle": {
+        "gif": "dog_music",
+        "breathe": {
+          "frame": 10,
+          "period": 3.2,
+          "depth": 0.012
+        }
+      },
+      "quiet": {
+        "gif": "dog_music",
+        "frame": 10
+      },
+      "react": {
+        "gif": "dog_good"
+      },
+      "happy": {
+        "gif": "dog_good"
+      },
+      "wave": {
+        "gif": "dog_good"
+      },
+      "sleep": {
+        "gif": "dog_sleepy2"
+      },
+      "fidgets": [
+        {
+          "gif": "dog_good"
+        },
+        {
+          "gif": "dog_music"
+        },
+        {
+          "gif": "dog_morning-drink"
+        }
+      ],
+      "stay": [
+        {
+          "gif": "dog_good"
+        }
+      ]
+    }
+  },
+  "lumei": {
+    "classic": {
+      "label": "小白",
+      "reactionClips": true,
+      "idle": {
+        "gif": "dog_music-dance",
+        "breathe": {
+          "frame": 12,
+          "period": 3.2,
+          "depth": 0.012
+        }
+      },
+      "quiet": {
+        "gif": "dog_music-dance",
+        "frame": 12
+      },
+      "react": {
+        "gif": "dog_jump"
+      },
+      "happy": {
+        "gif": "dog_heart"
+      },
+      "wave": {
+        "gif": "dog_send"
+      },
+      "sleep": {
+        "gif": "dog_delete"
+      },
+      "fidgets": [
+        {
+          "gif": "dog_jump"
+        },
+        {
+          "gif": "dog_music-dance"
+        },
+        {
+          "gif": "dog_sleepy"
+        },
+        {
+          "gif": "dog_morning-reading"
+        }
+      ],
+      "stay": [
+        {
+          "gif": "dog_usageOver3Hours"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "hug": {
+    "gif": "dog_521",
+    "facing": "lulu-left",
+    "intimate": true
+  },
+  "kiss": {
+    "gif": "dog_520",
+    "facing": "lulu-right",
+    "intimate": true
+  },
+  "nuzzle": {
+    "gif": "dog_special",
+    "facing": "lulu-left",
+    "intimate": true
+  },
+  "walk": {
+    "gif": "dog_after-work",
+    "facing": "lulu-right"
+  },
+  "eat": {
+    "gif": "dog_mealtime",
+    "facing": "lulu-left"
+  },
+  "sleep": {
+    "gif": "dog_sleep",
+    "facing": "lulu-left",
+    "intimate": true
+  },
+  "play": {
+    "gif": "dog_scroll",
+    "facing": "lulu-left"
+  }
+}

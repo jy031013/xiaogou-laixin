@@ -1,0 +1,132 @@
+[
+ {
+  "id": "kiss",
+  "label": "亲亲",
+  "file": "kiss.gif",
+  "intimate": true,
+  "group": "love"
+ },
+ {
+  "id": "hug",
+  "label": "抱抱",
+  "file": "hug.gif",
+  "intimate": true,
+  "group": "love"
+ },
+ {
+  "id": "nuzzle",
+  "label": "贴贴",
+  "file": "nuzzle.gif",
+  "intimate": true,
+  "group": "love"
+ },
+ {
+  "id": "heart",
+  "label": "爱你",
+  "file": "heart.gif",
+  "group": "love"
+ },
+ {
+  "id": "happy",
+  "label": "开心",
+  "file": "happy.gif",
+  "group": "happy"
+ },
+ {
+  "id": "hi",
+  "label": "你好呀",
+  "file": "hi.gif",
+  "group": "reply"
+ },
+ {
+  "id": "dance",
+  "label": "跳舞",
+  "file": "dance.gif",
+  "group": "happy"
+ },
+ {
+  "id": "water",
+  "label": "喝水啦",
+  "file": "water.gif",
+  "group": "daily"
+ },
+ {
+  "id": "eat",
+  "label": "吃饭啦",
+  "file": "eat.gif",
+  "group": "daily"
+ },
+ {
+  "id": "night",
+  "label": "晚安",
+  "file": "night.gif",
+  "group": "daily"
+ },
+ {
+  "id": "sleeptogether",
+  "label": "一起睡",
+  "file": "sleeptogether.gif",
+  "intimate": true,
+  "group": "love"
+ },
+ {
+  "id": "afterwork",
+  "label": "下班啦",
+  "file": "afterwork.gif",
+  "group": "daily"
+ },
+ {
+  "id": "music",
+  "label": "听歌",
+  "file": "music.gif",
+  "group": "happy"
+ },
+ {
+  "id": "focus",
+  "label": "看书啦",
+  "file": "focus.gif",
+  "group": "daily"
+ },
+ {
+  "id": "sleepy",
+  "label": "困了",
+  "file": "sleepy.gif",
+  "group": "daily"
+ },
+ {
+  "id": "goldensleep",
+  "label": "小鸡毛困了",
+  "file": "goldensleep.gif",
+  "group": "daily"
+ },
+ {
+  "id": "play",
+  "label": "一起玩",
+  "file": "play.gif",
+  "group": "happy"
+ },
+ {
+  "id": "cheer",
+  "label": "加油",
+  "file": "cheer.gif",
+  "group": "reply"
+ },
+ {
+  "id": "stretch",
+  "label": "伸懒腰",
+  "file": "stretch.gif",
+  "group": "daily"
+ },
+ {
+  "id": "morning",
+  "label": "起床啦",
+  "file": "morning.gif",
+  "group": "daily"
+ },
+ {
+  "id": "blanket",
+  "label": "钻被窝",
+  "file": "blanket.gif",
+  "group": "daily"
+ }
+]

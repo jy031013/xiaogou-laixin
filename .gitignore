@@ -1,0 +1,9 @@
+build/
+.build/
+*.app
+tools/cutout
+.DS_Store
+dist/
+.claude/worktrees/
+__pycache__/
+.wrangler/

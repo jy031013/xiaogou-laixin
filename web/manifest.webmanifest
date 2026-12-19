@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "小狗来信 · 网页版",
+  "short_name": "小狗来信",
+  "description": "小鸡毛与小白，替你把想念送到 TA 身边",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#fffdf6",
+  "theme_color": "#fffdf6",
+  "categories": ["social", "lifestyle"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "传话", "short_name": "传话", "url": "./?tab=compose", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "小工具", "short_name": "小工具", "url": "./?tab=tools", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

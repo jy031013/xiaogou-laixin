@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kiss",
+    "label": "亲亲",
+    "gif": "dog_520",
+    "group": "love",
+    "intimate": true
+  },
+  {
+    "id": "hug",
+    "label": "抱抱",
+    "gif": "dog_521",
+    "group": "love",
+    "intimate": true
+  },
+  {
+    "id": "nuzzle",
+    "label": "贴贴",
+    "gif": "dog_special",
+    "group": "love",
+    "intimate": true
+  },
+  {
+    "id": "heart",
+    "label": "爱你",
+    "gif": "dog_heart",
+    "group": "love"
+  },
+  {
+    "id": "happy",
+    "label": "开心",
+    "gif": "dog_jump",
+    "group": "happy"
+  },
+  {
+    "id": "hi",
+    "label": "你好呀",
+    "gif": "dog_good",
+    "group": "reply"
+  },
+  {
+    "id": "dance",
+    "label": "跳舞",
+    "gif": "dog_music-dance",
+    "group": "happy"
+  },
+  {
+    "id": "water",
+    "label": "喝水啦",
+    "gif": "dog_morning-drink",
+    "group": "daily"
+  },
+  {
+    "id": "eat",
+    "label": "吃饭啦",
+    "gif": "dog_mealtime",
+    "group": "daily"
+  },
+  {
+    "id": "night",
+    "label": "晚安",
+    "gif": "dog_delete",
+    "group": "daily"
+  },
+  {
+    "id": "sleeptogether",
+    "label": "一起睡",
+    "gif": "dog_sleep",
+    "group": "love",
+    "intimate": true
+  },
+  {
+    "id": "afterwork",
+    "label": "下班啦",
+    "gif": "dog_after-work",
+    "group": "daily"
+  },
+  {
+    "id": "music",
+    "label": "听歌",
+    "gif": "dog_music",
+    "group": "happy"
+  },
+  {
+    "id": "focus",
+    "label": "看书啦",
+    "gif": "dog_morning-reading",
+    "group": "daily"
+  },
+  {
+    "id": "sleepy",
+    "label": "困了",
+    "gif": "dog_sleepy",
+    "group": "daily"
+  },
+  {
+    "id": "goldensleep",
+    "label": "小鸡毛困了",
+    "gif": "dog_sleepy2",
+    "group": "daily"
+  },
+  {
+    "id": "play",
+    "label": "一起玩",
+    "gif": "dog_scroll",
+    "group": "happy"
+  },
+  {
+    "id": "cheer",
+    "label": "加油",
+    "gif": "dog_send",
+    "group": "reply"
+  },
+  {
+    "id": "stretch",
+    "label": "伸懒腰",
+    "gif": "dog_usageOver3Hours",
+    "group": "daily"
+  },
+  {
+    "id": "morning",
+    "label": "起床啦",
+    "gif": "dog_turn_on",
+    "group": "daily"
+  },
+  {
+    "id": "blanket",
+    "label": "钻被窝",
+    "gif": "dog_undo",
+    "group": "daily"
+  }
+]

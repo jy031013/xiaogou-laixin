@@ -1,0 +1,72 @@
+{
+ "*": {
+  "couple": [
+   "nuzzle",
+   "walk"
+  ]
+ },
+ "text": {
+  "couple": [
+   "nuzzle",
+   "walk"
+  ]
+ },
+ "kiss": {
+  "couple": "kiss"
+ },
+ "hug": {
+  "couple": "hug"
+ },
+ "nuzzle": {
+  "couple": "nuzzle"
+ },
+ "sleeptogether": {
+  "couple": "sleep"
+ },
+ "eat": {
+  "couple": "eat"
+ },
+ "play": {
+  "couple": "play"
+ },
+ "afterwork": {
+  "couple": "walk"
+ },
+ "click": {
+  "visitor": {
+   "lulu": "dog_good",
+   "lumei": [
+    "dog_jump",
+    "dog_heart"
+   ]
+  }
+ },
+ "remind_water": {
+  "couple": "none",
+  "visitor": {
+   "lulu": "dog_morning-drink",
+   "lumei": "dog_send"
+  }
+ },
+ "remind_stand": {
+  "couple": "none",
+  "visitor": {
+   "lulu": "dog_good",
+   "lumei": "dog_usageOver3Hours"
+  }
+ },
+ "focus": {
+  "couple": "none",
+  "visitor": {
+   "lulu": "dog_good",
+   "lumei": "dog_morning-reading"
+  }
+ },
+ "dance": {
+  "couple": "none",
+  "visitor": {
+   "lulu": "dog_music",
+   "lumei": "dog_music-dance"
+  }
+ }
+}
